@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Distributed-Denial-of-Service-Attack-Detection-for-Software-Defined-Network-Specific-Data",
+    "description": "Built deep learning models to identify DDoS and other attack types in software-defined network traffic. The work explored network feature preprocessing, class imbalance and robust multi-class classification.",
+    "html_url": "https://github.com/farhanashraf4/Distributed-Denial-of-Service-Attack-Detection-for-Software-Defined-Network-Specific-Data",
+    "language": null,
+    "updated_at": null,
+    "stargazers_count": null,
+    "forks_count": null
+  },
+  {
+    "name": "Hotel-Review-Based-Sentimental-Analysis",
+    "description": "Compared deep learning architectures and word embeddings for positive and negative hotel review classification, exploring how representation and model choice affect prediction quality.",
+    "html_url": "https://github.com/farhanashraf4/Hotel-Review-Based-Sentimental-Analysis",
+    "language": null,
+    "updated_at": null,
+    "stargazers_count": null,
+    "forks_count": null
+  },
+  {
+    "name": "Improvised-Face-Detection-and-Recognition-from-video",
+    "description": "Explored efficient face detection in video streams and PCA-based matching on grayscale facial images, with a focus on feature extraction and computational efficiency.",
+    "html_url": "https://github.com/farhanashraf4/Improvised-Face-Detection-and-Recognition-from-video",
+    "language": null,
+    "updated_at": null,
+    "stargazers_count": null,
+    "forks_count": null
+  },
+  {
+    "name": "Daily-Tracker",
+    "description": "Explored containerized application deployment and automated release workflows using Jenkins, Docker and AWS EC2.",
+    "html_url": "https://github.com/farhanashraf4/Daily-Tracker",
+    "language": null,
+    "updated_at": null,
+    "stargazers_count": null,
+    "forks_count": null
+  }
+]
